@@ -1,0 +1,8 @@
+{
+  "appId": "com.ordenycaos.game",
+  "appName": "Orden y Caos",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
